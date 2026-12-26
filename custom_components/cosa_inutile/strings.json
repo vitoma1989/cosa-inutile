@@ -1,0 +1,30 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Configura Cosa Inutile",
+        "description": "Inserisci la chiave API di Google Gemini, il modello desiderato e il prompt di sistema. L'integrazione invia solo il prompt di sistema e il messaggio dell'utente, senza allegare le entità di Home Assistant.",
+        "data": {
+          "api_key": "Chiave API Gemini",
+          "model": "Modello Gemini",
+          "prompt": "Prompt di sistema"
+        }
+      }
+    },
+    "error": {
+      "invalid_api_key": "La chiave API non può essere vuota."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Opzioni di Cosa Inutile",
+        "description": "Aggiorna il modello Gemini e il prompt di sistema.",
+        "data": {
+          "model": "Modello Gemini",
+          "prompt": "Prompt di sistema"
+        }
+      }
+    }
+  }
+}

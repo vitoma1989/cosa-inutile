@@ -1,0 +1,11 @@
+{
+  "domain": "cosa_inutile",
+  "name": "Cosa Inutile",
+  "codeowners": ["@vitoma1989"],
+  "config_flow": true,
+  "documentation": "https://github.com/vitoma1989/cosa-inutile",
+  "iot_class": "cloud_polling",
+  "issue_tracker": "https://github.com/vitoma1989/cosa-inutile/issues",
+  "requirements": ["google-genai"],
+  "version": "0.1.0"
+}
